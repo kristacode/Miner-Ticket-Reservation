@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Miner Tickets - Cybercore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MINER TICKETS</h1>
+    </header>
+
+    <main>
+        <!-- Ticket type selectors -->
+        <div class="ticket-types">
+            <button class="type-btn active" data-type="Concert">Concert</button>
+            <button class="type-btn" data-type="Movie">Movie</button>
+            <button class="type-btn" data-type="Exhibition">Exhibition</button>
+            <button class="type-btn" data-type="Sports">Sports</button>
+            <button class="type-btn" data-type="Festival">Festival</button>
+        </div>
+
+        <!-- Horizontal scrollable carousel for events -->
+        <div class="carousel-container">
+            <button class="scroll-btn left">&lt;</button>
+            <div class="carousel" id="event-carousel">
+                <!-- Event cards will be injected here -->
+            </div>
+            <button class="scroll-btn right">&gt;</button>
+        </div>
+
+        <!-- Cart summary -->
+        <section class="cart">
+            <h2>Cart</h2>
+            <div id="cart-items">
+                <p>No tickets added yet.</p>
+            </div>
+            <p id="subtotal">Subtotal: $0.00</p>
+            <button id="checkout-btn">Checkout</button>
+        </section>
+
+        <!-- Checkout modal -->
+        <div id="checkout-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Checkout</h2>
+                <div id="checkout-summary"></div>
+                <label>
+                    Discount Code:
+                    <input type="text" id="discount-code" placeholder="STUDENT10 or VIP20">
+                </label>
+                <label>
+                    Add Ticket Protection ($7):
+                    <input type="checkbox" id="ticket-protection">
+                </label>
+                <label>
+                    Credit Card Number:
+                    <input type="text" id="cc-number" placeholder="16-digit number">
+                </label>
+                <button id="confirm-payment">Confirm Payment</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
